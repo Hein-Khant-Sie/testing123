@@ -1,0 +1,154 @@
+{
+  "version": "transfer-mvp/1.0",
+  "tables": {
+    "Schools": {
+      "key": "school_id",
+      "required": true
+    },
+    "Programs": {
+      "key": "program_id",
+      "required": true
+    },
+    "Admission_Rules": {
+      "key": "program_id",
+      "required": false
+    },
+    "Costs": {
+      "key": "school_id",
+      "required": false
+    },
+    "Coverage": {
+      "key": "school_id",
+      "required": false
+    }
+  },
+  "fields": {
+    "zip_code": {
+      "type": "zip",
+      "sheet": "Schools"
+    },
+    "state": {
+      "type": "text",
+      "sheet": "Schools"
+    },
+    "degree_level": {
+      "type": "text"
+    },
+    "major_name": {
+      "type": "text"
+    },
+    "city": {
+      "type": "text",
+      "sheet": "Schools"
+    },
+    "system": {
+      "type": "text",
+      "sheet": "Schools"
+    },
+    "transfer_acceptance": {
+      "type": "boolean"
+    },
+    "school_transfer_acceptance": {
+      "type": "boolean",
+      "sheet": "Schools",
+      "column": "transfer_acceptance"
+    },
+    "min_gpa": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "min_gpa"
+      }
+    },
+    "min_transfer_credits": {
+      "type": "number",
+      "min": 0,
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "min_transfer_credits"
+      }
+    },
+    "prerequisites": {
+      "type": "courses",
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "prerequisite_courses"
+      }
+    },
+    "application_requirements": {
+      "type": "text",
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "transfer_app_requirements"
+      }
+    },
+    "deadline": {
+      "type": "date",
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "deadline"
+      }
+    },
+    "deadline_kind": {
+      "type": "text"
+    },
+    "applicable_year": {
+      "type": "integer",
+      "min": 1000,
+      "max": 9999,
+      "mirror": {
+        "sheet": "Admission_Rules",
+        "column": "applicable_year"
+      }
+    },
+    "delivery_mode": {
+      "type": "enum",
+      "mapping": {
+        "in-person": "in_person",
+        "online": "online",
+        "hybrid": "hybrid"
+      }
+    },
+    "tuition_in_state_year": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000
+    },
+    "tuition_out_state_year": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000
+    },
+    "living_cost_year": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000
+    },
+    "commute_cost_month": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000
+    },
+    "on_campus_work": {
+      "type": "boolean"
+    },
+    "part_time_friendly": {
+      "type": "boolean"
+    },
+    "program_rank": {
+      "type": "number",
+      "min": 0
+    },
+    "data_status": {
+      "type": "text"
+    }
+  },
+  "contract": {
+    "primary": "Programs",
+    "null_policy": "preserve_program_nulls",
+    "rank_policy": "display_only_not_used_for_ranking",
+    "deadline_default": "missing deadline kind remains unknown"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "transfer-mvp/1.0",
+  "profile": {
+    "application_year": 2027,
+    "gpa": 2.60,
+    "major_strategy": "decided",
+    "major": {
+      "state": "selected",
+      "values": ["Computer Science"],
+      "required": true
+    },
+    "origin_zip": "10010",
+    "academic_evidence": [
+      {
+        "program_id": "S01-P01",
+        "application_year": 2027,
+        "confirmed_entry_credits": 30,
+        "confirmed_completed_prerequisites": ["ENG 101", "MAT 101"]
+      }
+    ]
+  }
+}

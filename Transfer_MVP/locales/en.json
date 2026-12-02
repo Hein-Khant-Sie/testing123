@@ -1,0 +1,4 @@
+{
+  "input.yesno": "{label} [{default}]: ",
+  "input.yesno_hint": "Enter y or n."
+}

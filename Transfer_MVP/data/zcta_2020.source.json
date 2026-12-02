@@ -1,0 +1,7 @@
+{
+  "source_version": "US Census 2020 ZCTA Gazetteer",
+  "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_zcta_national.zip",
+  "archive_sha256": "335402fb16b41303a3760f8956d2af005bbd6919b8dc6f4a96048af0005957a6",
+  "csv_sha256": "679b78f809c6573eabaa7aa0905d3c1f432c51edd67abe0bb1713cc2e5c6963c",
+  "records": 33144
+}

@@ -1,0 +1,4 @@
+{
+  "input.yesno": "{label} [{default}]：",
+  "input.yesno_hint": "请输入 y/n 或 是/否。"
+}

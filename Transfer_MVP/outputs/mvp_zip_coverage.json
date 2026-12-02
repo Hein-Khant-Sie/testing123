@@ -1,0 +1,265 @@
+{
+  "data_version": "ef54e72053d975f26cddc41006bc46d8e777f2240ea3e1f052abe30f97734057",
+  "geo_version": "US Census 2020 ZCTA Gazetteer / sha256:679b78f809c6573eabaa7aa0905d3c1f432c51edd67abe0bb1713cc2e5c6963c / institutional sha256:554eb9af523b940ade4b217373b290bf5bfbccb95b395c77c1b6edfd183c2d63",
+  "school_count": 15,
+  "mapped_count": 15,
+  "coverage_rate": 1.0,
+  "census_mapped_count": 14,
+  "institutional_mapped_count": 1,
+  "schools_without_program_count": 0,
+  "status_counts": {
+    "mapped": 15,
+    "unmapped": 0,
+    "school_zip_missing": 0,
+    "school_zip_invalid": 0,
+    "geo_data_unavailable": 0
+  },
+  "review": {
+    "unmapped_zip_codes": [],
+    "missing_zip_school_ids": [],
+    "invalid_zip_school_ids": []
+  },
+  "schools": [
+    {
+      "school_id": "S01",
+      "school_name": "Hunter College",
+      "zip_code": "10065",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.764628,
+        -73.963144
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S02",
+      "school_name": "Baruch College",
+      "zip_code": "10010",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.739104,
+        -73.982455
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S03",
+      "school_name": "Queens College",
+      "zip_code": "11367",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.730145,
+        -73.82703
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S04",
+      "school_name": "City College of New York",
+      "zip_code": "10031",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.825288,
+        -73.950045
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S05",
+      "school_name": "Brooklyn College",
+      "zip_code": "11210",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.628144,
+        -73.946323
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S06",
+      "school_name": "Lehman College",
+      "zip_code": "10468",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.86894,
+        -73.899995
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S07",
+      "school_name": "John Jay College",
+      "zip_code": "10019",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.765829,
+        -73.987341
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S08",
+      "school_name": "SUNY Albany",
+      "zip_code": "12222",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        42.685261,
+        -73.82323
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S09",
+      "school_name": "Binghamton University",
+      "zip_code": "13902",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        42.088824,
+        -75.968883
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S10",
+      "school_name": "University at Buffalo",
+      "zip_code": "14260",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        43.001,
+        -78.79
+      ],
+      "point_source": {
+        "kind": "institutional",
+        "label": "University at Buffalo North Campus — Flint Entrance",
+        "url": "https://www.buffalo.edu/admissions/visit.to-north-campus.html",
+        "postal_reference_url": "https://www.buffalo.edu/administrative-services/campus-mail/campus-addresses-and-zip-codes.html"
+      }
+    },
+    {
+      "school_id": "S11",
+      "school_name": "Stony Brook University",
+      "zip_code": "11794",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        40.913615,
+        -73.125246
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S12",
+      "school_name": "SUNY New Paltz",
+      "zip_code": "12561",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        41.759307,
+        -74.096058
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S13",
+      "school_name": "SUNY Oswego",
+      "zip_code": "13126",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        43.438798,
+        -76.457454
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S14",
+      "school_name": "SUNY Oneonta",
+      "zip_code": "13820",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        42.483412,
+        -75.036892
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    },
+    {
+      "school_id": "S15",
+      "school_name": "SUNY Plattsburgh",
+      "zip_code": "12901",
+      "program_count": 10,
+      "status": "mapped",
+      "point": [
+        44.703651,
+        -73.472669
+      ],
+      "point_source": {
+        "kind": "census_zcta",
+        "label": "US Census 2020 ZCTA Gazetteer",
+        "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html"
+      }
+    }
+  ]
+}
